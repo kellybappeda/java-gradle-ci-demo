@@ -17,3 +17,4 @@ Automated CI/CD pipeline using GitHub Actions, Gradle, and Docker Buildx with Gi
 ## Quick Run
 ```bash
 docker run --rm --platform linux/amd64 kellybappeda/java-gradle-ci-demo:latest
+```
