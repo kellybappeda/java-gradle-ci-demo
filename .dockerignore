@@ -1,6 +1,5 @@
 .git
 .gitignore
 .gradle
-build
 *.md
 .DS_Store
