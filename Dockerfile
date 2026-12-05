@@ -1,4 +1,4 @@
-#Candidat B
+#candidate B
 FROM bellsoft/liberica-openjre-alpine:17
 WORKDIR /app
 COPY build/libs/java-gradle-ci-demo-0.0.1-SNAPSHOT.jar app.jar
